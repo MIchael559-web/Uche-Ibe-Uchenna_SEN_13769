@@ -1,0 +1,13 @@
+.navbar{
+    display:flex;
+    justify-content:space-between;
+}
+.menue-items{
+    display:flex;
+    gap: 40px;
+    list-style-type: none;
+}
+.log{
+    display: flex;
+    flex-direction: column;
+}
